@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Linda's Chicken & Fish has served Watson's favorite soul food and fresh seafood since 1978. Famous fried chicken, shrimp po'boys, and homemade gumbo. Dine-in, drive-thru, and catering available.">
+    <meta name="keywords" content="soul food Watson LA, fried chicken Watson Louisiana, seafood restaurant Highway 16, Linda's Chicken Fish, Watson restaurant, soul food Denham Springs">
+    <title>Linda's Chicken & Fish | Soul Food & Seafood Restaurant - Watson, LA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600;700&family=Lobster+Two:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #C8102E;
+            --secondary-color: #8B4513;
+            --accent-color: #DAA520;
+            --background-color: #FFF8F0;
+            --text-dark: #2C1810;
+            --text-light: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--background-color);
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .accent-text {
+            font-family: 'Lobster Two', cursive;
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--primary-color);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            font-family: 'Playfair Display', serif;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        .phone-nav {
+            background: var(--accent-color);
+            padding: 0.5rem 1rem;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .phone-nav:hover {
+            background: #C8A820;
+            color: var(--text-light);
+        }
+
+        /* Mobile Menu */
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(44,24,16,0.6), rgba(44,24,16,0.6)),
+                        linear-gradient(to bottom, var(--primary-color), var(--secondary-color));
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 8rem 2rem 6rem;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .hero .tagline {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            font-family: 'Lobster Two', cursive;
+            color: var(--accent-color);
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        .hero .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s;
+            font-weight: bold;
+            font-size: 1.1rem;
+            border: none;
+            cursor: pointer;
+            min-width: 200px;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--primary-color);
+            color: white;
+            box-shadow: 0 4px 15px rgba(200, 16, 46, 0.3);
+        }
+
+        .btn-primary:hover {
+            background: #A00D25;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(200, 16, 46, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary-color);
+        }
+
+        .btn-gold {
+            background: var(--accent-color);
+            color: var(--text-dark);
+        }
+
+        .btn-gold:hover {
+            background: #C8A820;
+            transform: translateY(-2px);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* Sections */
+        section {
+            padding: 5rem 0;
+        }
+
+        section:nth-child(even) {
+            background-color: white;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            margin-bottom: 3rem;
+            font-style: italic;
+        }
+
+        /* Signature Dishes Section */
+        .dishes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .dish-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 3px solid var(--background-color);
+        }
+
+        .dish-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border-color: var(--accent-color);
+        }
+
+        .dish-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+        }
+
+        .dish-card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+        }
+
+        .dish-card p {
+            color: var(--text-dark);
+            line-height: 1.8;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-top: 3rem;
+        }
+
+        .about-text h3 {
+            color: var(--secondary-color);
+            margin-bottom: 1.5rem;
+            font-size: 2rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .about-highlights {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+
+        .highlight-item {
+            background: var(--background-color);
+            padding: 1rem;
+            border-radius: 10px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .highlight-item strong {
+            color: var(--primary-color);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+
+        .about-image {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            color: white;
+        }
+
+        .about-image .stat {
+            margin: 2rem 0;
+        }
+
+        .about-image .stat-number {
+            font-size: 4rem;
+            font-weight: bold;
+            font-family: 'Playfair Display', serif;
+            color: var(--accent-color);
+        }
+
+        .about-image .stat-label {
+            font-size: 1.2rem;
+            margin-top: 0.5rem;
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-badge {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+            border: 3px solid var(--background-color);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-badge h3 {
+            color: var(--secondary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        /* Testimonials Section */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .testimonial-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid var(--accent-color);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .stars {
+            color: var(--accent-color);
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        /* Hours & Location Section */
+        .hours-location-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .hours-box, .location-box {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .hours-box h3, .location-box h3 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .hours-list {
+            list-style: none;
+        }
+
+        .hours-list li {
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--background-color);
+            display: flex;
+            justify-content: space-between;
+            font-size: 1.1rem;
+        }
+
+        .hours-list li:last-child {
+            border-bottom: none;
+        }
+
+        .day {
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        .location-box p {
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .map-container {
+            margin-top: 1.5rem;
+            border-radius: 10px;
+            overflow: hidden;
+            height: 300px;
+            background: var(--background-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid var(--accent-color);
+        }
+
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .contact-form {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .contact-form h3 {
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+
+        .contact-form input,
+        .contact-form select,
+        .contact-form textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid var(--background-color);
+            border-radius: 8px;
+            font-family: 'Open Sans', sans-serif;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .contact-form input:focus,
+        .contact-form select:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--accent-color);
+        }
+
+        .contact-form button {
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        .contact-info {
+            background: var(--primary-color);
+            color: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+        }
+
+        .contact-info h3 {
+            color: var(--accent-color);
+            margin-bottom: 2rem;
+            font-size: 1.8rem;
+        }
+
+        .contact-item {
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .contact-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .contact-item h4 {
+            color: var(--accent-color);
+            margin-bottom: 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .contact-item p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+        }
+
+        .contact-item a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .contact-item a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Sticky Call Button (Mobile) */
+        .sticky-call-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--accent-color);
+            color: var(--text-dark);
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 5px 20px rgba(218, 165, 32, 0.4);
+            display: none;
+            align-items: center;
+            gap: 0.5rem;
+            z-index: 99;
+            transition: all 0.3s;
+        }
+
+        .sticky-call-btn:hover {
+            background: #C8A820;
+            transform: scale(1.05);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 3rem 0 1.5rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-section a {
+            color: white;
+            text-decoration: none;
+        }
+
+        .footer-section a:hover {
+            color: var(--accent-color);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+            }
+
+            nav ul.active {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--primary-color);
+                padding: 1rem;
+                gap: 0;
+            }
+
+            nav ul.active li {
+                padding: 1rem 0;
+                border-bottom: 1px solid rgba(255,255,255,0.1);
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero .tagline {
+                font-size: 1.2rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+
+            section h2 {
+                font-size: 2rem;
+            }
+
+            .about-content,
+            .contact-content,
+            .hours-location-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-highlights {
+                grid-template-columns: 1fr;
+            }
+
+            .dishes-grid,
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .sticky-call-btn {
+                display: flex;
+            }
+        }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">Linda's Chicken & Fish</div>
+            <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+            <ul id="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Signature Dishes</a></li>
+                <li><a href="#hours">Hours</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="tel:+12256658604" class="phone-nav">📞 (225) 665-8604</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <h1>Linda's Chicken & Fish</h1>
+        <p class="tagline">Watson's Soul Food Tradition Since 1978</p>
+        <p class="subtitle">Where Louisiana Soul Food Meets Fresh Gulf Seafood</p>
+        <div class="hero-buttons">
+            <a href="tel:+12256658604" class="btn btn-primary">📞 Order Now - (225) 665-8604</a>
+            <a href="#menu" class="btn btn-secondary">View Our Favorites</a>
+        </div>
+    </section>
+
+    <section id="menu" style="background-color: white;">
+        <div class="container">
+            <h2>Our Famous Favorites</h2>
+            <p class="section-subtitle">Authentic family recipes passed down through generations</p>
+            <div class="dishes-grid">
+                <div class="dish-card">
+                    <div class="dish-icon">🍗</div>
+                    <h3>Fried Chicken</h3>
+                    <p>Crispy, golden, and perfectly seasoned - our signature recipe since 1978. Made fresh daily with our secret blend of spices.</p>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-icon">🦐</div>
+                    <h3>Seafood Dinners</h3>
+                    <p>Fresh Gulf seafood fried to perfection with your choice of homemade sides. Catfish, shrimp, and oysters straight from Louisiana waters.</p>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-icon">🥖</div>
+                    <h3>Shrimp Po'Boys</h3>
+                    <p>Louisiana tradition on authentic French bread with all the fixings. Generous portions and bold flavors in every bite.</p>
+                </div>
+                <div class="dish-card">
+                    <div class="dish-icon">🍲</div>
+                    <h3>Homemade Gumbo</h3>
+                    <p>Rich, flavorful, and made from scratch daily. A Louisiana classic with the perfect blend of spices and fresh ingredients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>Serving Watson's Favorite Soul Food for Nearly 50 Years</h2>
+            <p class="section-subtitle">A family tradition of authentic Louisiana cuisine</p>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Story</h3>
+                    <p>For nearly five decades, the Wall family has been serving Watson's favorite fried chicken, fresh seafood, and authentic soul food. What started in 1978 as a small family restaurant has become a beloved local landmark, serving generations of families with the same recipes and warm hospitality that made us famous.</p>
+                    <p>Every dish at Linda's is made with care, using time-honored family recipes and the freshest ingredients. From our crispy fried chicken to our homemade gumbo, everything is prepared fresh daily with the same dedication to quality that has kept customers coming back for 48 years.</p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <strong>Family Owned</strong>
+                            Wall family operated since 1978
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Local Landmark</strong>
+                            Watson's gathering place on Highway 16
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Fresh Daily</strong>
+                            Made from scratch every morning
+                        </div>
+                        <div class="highlight-item">
+                            <strong>Authentic Recipes</strong>
+                            Passed down through generations
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="stat">
+                        <div class="stat-number">48</div>
+                        <div class="stat-label">Years Serving Watson</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">⭐ 4.5</div>
+                        <div class="stat-label">Customer Rating</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">1978</div>
+                        <div class="stat-label">Established</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background-color: white;">
+        <div class="container">
+            <h2>How We Serve You</h2>
+            <p class="section-subtitle">Multiple ways to enjoy our authentic soul food</p>
+            <div class="services-grid">
+                <div class="service-badge">
+                    <div class="service-icon">🍽️</div>
+                    <h3>Dine-In</h3>
+                    <p>Enjoy our warm, welcoming atmosphere</p>
+                </div>
+                <div class="service-badge">
+                    <div class="service-icon">🚗</div>
+                    <h3>Drive-Thru</h3>
+                    <p>Quick and convenient pickup</p>
+                </div>
+                <div class="service-badge">
+                    <div class="service-icon">🥡</div>
+                    <h3>Takeaway</h3>
+                    <p>Call ahead for faster service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <p class="section-subtitle">Hear from the families we've served for generations</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Best fried chicken in Louisiana! My family has been coming here for over 30 years. The quality never changes - always fresh, always delicious."</p>
+                    <p class="testimonial-author">- Sarah M., Watson</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The shrimp po'boys are incredible! Generous portions and authentic Louisiana flavor. This is true soul food done right."</p>
+                    <p class="testimonial-author">- James T., Denham Springs</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"A Watson institution! The gumbo is the best I've ever had, and the drive-thru makes it so easy to grab a quick meal without sacrificing quality."</p>
+                    <p class="testimonial-author">- Michelle R., Livingston</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hours" style="background-color: white;">
+        <div class="container">
+            <h2>Come See Us</h2>
+            <p class="section-subtitle">Find us on Highway 16 in Watson</p>
+            <div class="hours-location-grid">
+                <div class="hours-box">
+                    <h3>⏰ Hours of Operation</h3>
+                    <ul class="hours-list">
+                        <li>
+                            <span class="day">Monday</span>
+                            <span>10:30 AM - 9:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Tuesday</span>
+                            <span>10:30 AM - 9:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Wednesday</span>
+                            <span>10:30 AM - 9:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Thursday</span>
+                            <span>10:30 AM - 9:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Friday</span>
+                            <span>10:30 AM - 9:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Saturday</span>
+                            <span>10:30 AM - 3:00 PM</span>
+                        </li>
+                        <li>
+                            <span class="day">Sunday</span>
+                            <span>10:30 AM - 3:00 PM</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="location-box">
+                    <h3>📍 Location</h3>
+                    <p><strong>Address:</strong><br>34790 LA-16<br>Watson, LA 70706</p>
+                    <p><strong>Phone:</strong><br><a href="tel:+12256658604">(225) 665-8604</a></p>
+                    <p><strong>Directions:</strong><br>Located on Louisiana Highway 16, easily accessible with ample parking and drive-thru service.</p>
+                    <div class="map-container">
+                        <div style="text-align: center; padding: 2rem;">
+                            <div style="font-size: 3rem; margin-bottom: 1rem;">📍</div>
+                            <p><strong>34790 LA-16, Watson, LA 70706</strong></p>
+                            <a href="https://www.google.com/maps/search/?api=1&query=34790+LA-16+Watson+LA+70706" target="_blank" class="btn btn-gold" style="margin-top: 1rem; display: inline-block;">Get Directions</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p class="section-subtitle">Questions about catering? Send us a message!</p>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Your Phone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="inquiry-type">Inquiry Type</label>
+                            <select id="inquiry-type" name="inquiry-type">
+                                <option value="general">General Question</option>
+                                <option value="catering">Catering Request</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-item">
+                        <h4>📞 Phone</h4>
+                        <p><a href="tel:+12256658604">(225) 665-8604</a></p>
+                        <p style="font-size: 0.95rem; opacity: 0.9;">Call us to place an order or inquire about catering</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>📍 Address</h4>
+                        <p>34790 LA-16<br>Watson, LA 70706</p>
+                        <p style="font-size: 0.95rem; opacity: 0.9;">On Highway 16 with drive-thru access</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>⏰ Hours</h4>
+                        <p>Mon-Fri: 10:30 AM - 9:00 PM<br>Sat-Sun: 10:30 AM - 3:00 PM</p>
+                    </div>
+                    <div class="contact-item">
+                        <h4>🎉 Catering Services</h4>
+                        <p>Make your event special with our authentic soul food. Contact us for custom catering packages for any occasion.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Linda's Chicken & Fish</h3>
+                    <p>Serving Watson's favorite soul food and fresh seafood since 1978. Family owned and operated by the Wall family.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Signature Dishes</a></li>
+                        <li><a href="#hours">Hours & Location</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📞 <a href="tel:+12256658604">(225) 665-8604</a></li>
+                        <li>📍 34790 LA-16, Watson, LA 70706</li>
+                        <li>⏰ Mon-Fri: 10:30 AM - 9:00 PM</li>
+                        <li>⏰ Sat-Sun: 10:30 AM - 3:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Linda's Chicken & Fish. All rights reserved. | Serving Watson, Louisiana since 1978</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="tel:+12256658604" class="sticky-call-btn">
+        📞 Call Now
+    </a>
+
+    <script>
+        // Mobile menu toggle
+        function toggleMenu() {
+            const menu = document.getElementById('nav-menu');
+            menu.classList.toggle('active');
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    // Close mobile menu if open
+                    const menu = document.getElementById('nav-menu');
+                    menu.classList.remove('active');
+                }
+            });
+        });
+
+        // Form handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const inquiryType = document.getElementById('inquiry-type').value;
+            const message = document.getElementById('message').value;
+
+            // In a real implementation, this would send to a server
+            // For now, we'll show a success message
+            alert(`Thank you, ${name}! We've received your ${inquiryType === 'catering' ? 'catering request' : 'message'} and will get back to you soon at ${email}${phone ? ' or ' + phone : ''}.\n\nFor immediate assistance, please call us at (225) 665-8604.`);
+
+            // Reset form
+            this.reset();
+        });
+
+        // Show/hide sticky call button on scroll
+        window.addEventListener('scroll', function() {
+            const stickyBtn = document.querySelector('.sticky-call-btn');
+            if (window.scrollY > 300) {
+                stickyBtn.style.display = 'flex';
+            } else {
+                stickyBtn.style.display = 'none';
+            }
+        });
+
+        // Add touch-friendly interactions for mobile
+        if ('ontouchstart' in window) {
+            document.body.classList.add('touch-device');
+        }
+    </script>
+</body>
+</html>
